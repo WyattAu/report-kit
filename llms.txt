@@ -1,10 +1,10 @@
 # report-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Trial balance and aging reports over a double-entry ledger: per-currency by construction, with the accounting equation as a runtime check. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [report-kit](https://docs.rs/report-kit): v?, 
+- [report-kit](https://docs.rs/report-kit): v0.2.3, Trial balance and aging reports over a double-entry ledger: per-currency by construction, with the accounting equation as a runtime check
 
 ## Docs
 
